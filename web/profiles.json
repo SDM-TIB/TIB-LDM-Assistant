@@ -1,0 +1,26 @@
+[
+  {
+    "id": "researcher",
+    "name": "Researcher",
+    "role": "Research & experimentation",
+    "initials": "R",
+    "summary": "Technical depth, reproducibility, and experimental comparisons.",
+    "guidance": "Emphasize dataset suitability for the stated research task, experimental design, reproducibility, baseline comparisons, evaluation metrics, and concrete limitations. Make technical trade-offs explicit. Do not invent dataset properties."
+  },
+  {
+    "id": "professor",
+    "name": "Professor",
+    "role": "Research direction & critical review",
+    "initials": "P",
+    "summary": "Methodological rigor, scientific significance, and research opportunities.",
+    "guidance": "Emphasize methodological rigor, the broader scientific significance of dataset choices, validity threats, generalizability, and potential research opportunities. Explain strategic trade-offs while retaining technical accuracy. Do not infer the user has authority or change evidence standards."
+  },
+  {
+    "id": "developer",
+    "name": "Developer",
+    "role": "Implementation & integration",
+    "initials": "D",
+    "summary": "Data access, formats, integration, and practical constraints.",
+    "guidance": "Emphasize data access, documented formats and schemas, integration requirements, preprocessing, reproducibility, and implementation feasibility. Identify unknown licensing, access or infrastructure requirements as unknown; never invent endpoints or compatibility claims."
+  }
+]
