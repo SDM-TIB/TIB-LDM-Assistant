@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1498954911.svg)](https://doi.org/10.5281/zenodo.25337014)
 # TIB-LDM Assistant
 
 A research interface for finding datasets, extracting dataset metadata from scientific papers and planning knowledge graphs with SDM-RDFizer.
